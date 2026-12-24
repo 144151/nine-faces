@@ -9,8 +9,9 @@ demo/
 example_project/
 *.npz
 
-# pictures: only the ones in docs/img belong here
+# pictures: only docs/img and the example sheet belong here
 *.png
 *.jpg
 *.psd
 !docs/img/*
+!skills/l2d-turnsheet/references/sheet_example.jpg

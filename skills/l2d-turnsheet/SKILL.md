@@ -11,7 +11,7 @@ description: 用一张画出来的 3×3 九宫格参考图，把 Live2D / 2D 立
 
 ## 需要什么
 - 拆好层的正面立绘：合成图 `front.png`，每层一张 PNG 和位置（`layers.json`，从后往前）。拆层本身不归这里管。
-- 一张 3×3 参考图。没有就先出图，见 [references/sheet.md](references/sheet.md)。**图不合格，后面全白做。**
+- 一张 3×3 参考图，版式、画质、角度都照 [references/sheet_example.jpg](references/sheet_example.jpg)。没有就先出图：要求和实际用过的提示词在 [references/sheet.md](references/sheet.md)。**图不合格，后面全白做。**
 - Python 3.10+，`numpy scipy opencv-python`（4.7 以上）。`runtime/turnfield.mjs` 要 Node 18+，没有别的依赖。
 
 ## 流程
@@ -31,7 +31,7 @@ description: 用一张画出来的 3×3 九宫格参考图，把 Live2D / 2D 立
 
 然后把 `work/field.json` 接进自己的绑定，见 [references/rigging.md](references/rigging.md)。接好以后用绑定的渲染图再跑一次第 7 步：`python scripts/error.py project.json <渲染图文件夹>`，同一把尺子量两边。
 
-先想看一遍全过程：`python example/run_all.py demo`（约一分钟）。它画一个测试角色，把每一步跑完，再和已知的真值对。`demo/project.json` 就是配置的完整例子。改过脚本后也跑它。
+先想看一遍全过程：`python example/run_all.py demo`（约一分钟）。它画一个测试角色，把每一步跑完，再和已知的真值对。`demo/project.json` 就是配置的完整例子。这个角色只用来验算法，不是参考图该有的样子。改过脚本后也跑它。
 
 ## 合格线（眼距的倍数，八个角度平均）
 眼 0.02，鼻和嘴 0.03，下巴 0.04，下颌线中位 0.015、九成以内 0.04。第一次用在 5K 立绘（眼距 327 像素）上，做到眼 2.4、鼻 4.4、嘴 3.0、下颌线 2.2 像素。

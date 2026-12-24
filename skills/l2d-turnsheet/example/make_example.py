@@ -1,4 +1,5 @@
 """Draws a simple test character with code, turns it as a solid body, and writes a complete example project.
+It only tests the algorithm.  It is NOT what a reference sheet should look like: for that see references/sheet_example.jpg.
     python make_example.py [folder]
 The true movement is known here (truth.npz), so the whole pipeline can be checked without anybody's artwork."""
 import json, sys
