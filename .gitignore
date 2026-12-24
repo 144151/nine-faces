@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# made by the scripts
+work/
+demo/
+example_project/
+*.npz
+
+# pictures: only the ones in docs/img belong here
+*.png
+*.jpg
+*.psd
+!docs/img/*

@@ -1,0 +1,40 @@
+{
+  "front": "front.png",
+  "sheet": "sheet.png",
+  "layers": "layers.json",
+  "work": "work",
+  "head": [0, 0, 1500, 1560],
+  "axis_x": 750,
+  "symmetric": true,
+  "anchor": {"patch": [750, 1238, 90, 80], "neck_offset": {"-1": 0, "0": 0, "1": 0}},
+  "plates": {
+    "eye_L": [645, 728, 190, 170], "eye_R": [855, 728, 190, 170],
+    "nose": [750, 852, 44, 44], "mouth": [750, 914, 130, 50],
+    "brow_L": [645, 604, 140, 44], "brow_R": [855, 604, 140, 44]
+  },
+  "strokes": {"nose": [750, 852]},
+  "jaw": {
+    "outline": [[478, 560], [500, 760], [560, 900], [650, 970], [750, 1010], [850, 970], [940, 900], [1000, 760], [1022, 560]],
+    "skin": [[750, 960], [640, 880], [560, 800]],
+    "neck": [[750, 1080]],
+    "hand": {}
+  },
+  "read": {},
+  "groups": {
+    "eye_L": {"layers": ["eye_L*", "iris_L*", "lash_L*"], "move": "plate:eye_L"},
+    "eye_R": {"layers": ["eye_R*", "iris_R*", "lash_R*"], "move": "plate:eye_R"},
+    "brow_L": {"layers": ["brow_L*"], "move": "plate:brow_L"},
+    "brow_R": {"layers": ["brow_R*"], "move": "plate:brow_R"},
+    "nose": {"layers": ["nose*"], "move": "plate:nose"},
+    "mouth": {"layers": ["mouth*"], "move": "plate:mouth"},
+    "face": {"layers": ["face*", "blush*", "hair_shadow"], "move": "face"},
+    "ear_L": {"layers": ["ear_L*"], "move": "own", "tie": [{"to": "face", "box": [478, 690, 16, 110]}], "hand": []},
+    "ear_R": {"layers": ["ear_R*"], "move": "own", "tie": [{"to": "face", "box": [1006, 690, 16, 110]}], "hand": []},
+    "bangs": {"layers": ["bang*"], "move": "shell"},
+    "side_L": {"layers": ["side_L*"], "move": "shell"},
+    "side_R": {"layers": ["side_R*"], "move": "shell"},
+    "back": {"layers": ["back_hair*"], "move": "own", "hand": []},
+    "hat": {"layers": ["hat*"], "move": "own", "plain": true},
+    "body": {"layers": ["*"], "move": "fixed"}
+  }
+}
